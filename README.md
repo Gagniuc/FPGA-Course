@@ -1,5 +1,5 @@
 # FPGA
-The first lesson of this course is simple: FPGA technology offers almost limitless possibilities. You can build your own measurement instruments, design your own digital circuits, and turn your wildest ideas into real hardware without spending a fortune on specialized equipment. Of course, this freedom comes at a cost: time. But I bet you are a poor student, and time is probably the only resource you have in abundance. Use it wisely.
+The first lesson of this course is simple: FPGA is limitless. You can build your own measurement devices and make your wildest dreams come true without spending a fortune on hardware ever again. This dream costs time, but I bet you are poor and time is all you have.
 
 The course is based on the OMDAZZ Cyclone IV E development board (EP4CE10E22C8N), with a 50 MHz oscillator. The lectures follow the design of digital circuits in Verilog, from elementary logic gates to complete FPGA systems, with practical examples in Quartus and experiments on the physical board.
 
