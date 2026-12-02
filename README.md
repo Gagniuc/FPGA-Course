@@ -1,4 +1,4 @@
-# FPGA
+# FPGA Course
 The first lesson of this course is simple: FPGA is limitless. You can build your own measurement devices and make your wildest dreams come true without spending a fortune on hardware ever again. This dream costs time, but I bet you are poor and time is all you have.
 
 The course is based on the OMDAZZ Cyclone IV E development board (EP4CE10E22C8N), with a 50 MHz oscillator. The lectures follow the design of digital circuits in Verilog, from elementary logic gates to complete FPGA systems, with practical examples in Quartus and experiments on the physical board.
